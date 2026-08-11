@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สุขสันต์วันแม่ 💙</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+
+  <div class="sky-deco" id="skyDeco"></div>
+
+  <button id="saveBtn" onclick="downloadCard()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></svg>
+    บันทึกการ์ด
+  </button>
+
+  <!-- COVER / ENVELOPE -->
+  <div id="cover">
+    <div class="cover-title">สุขสันต์วันแม่<br>จากใจดวงน้อย ๆ 💙</div>
+    <div class="envelope-wrap" id="envelope" onclick="openEnvelope()">
+      <div class="env-shadow-fold"></div>
+      <div class="env-shadow-fold right"></div>
+      <div class="env-body"></div>
+      <div class="letter-peek"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.7-10-9.3C0.4 8.3 2 4.5 5.6 4.1c2-.2 3.7.9 4.4 2.5.7-1.6 2.4-2.7 4.4-2.5C18 4.5 19.6 8.3 18 11.7 15.5 16.3 12 21 12 21z"/></svg>
+      </div>
+    </div>
+    <div class="tap-hint">แตะที่จดหมายเพื่อเปิดอ่าน ✨</div>
+  </div>
+
+  <!-- BOOK -->
+  <div id="book">
+    <div class="card">
+      <div class="pages" id="pages">
+
+        <!-- PAGE 1 -->
+        <div class="page" data-i="0">
+          <div class="eyebrow">Happy Mother's Day</div>
+          <h1>สุขสันต์วันแม่ครับ 💙</h1>
+          <div class="photo-frame filled" id="frame-p1">
+            <img id="img-p1" src="images/p1.jpg" style="display:block;">
+          </div>
+          <p>วันนี้เป็นวันพิเศษของคนพิเศษที่สุดในชีวิตของหนู...ขอให้แม่เปิดดูทีละหน้านะครับ 🌷</p>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="page" data-i="1">
+          <div class="eyebrow">ขอบคุณครับ</div>
+          <h1>ขอบคุณสำหรับทุกวัน</h1>
+          <div class="photo-frame filled" id="frame-p2">
+            <img id="img-p2" src="images/p2.jpg" style="display:block;">
+          </div>
+          <p>ขอบคุณที่เลี้ยงดูหนูมาด้วยความรักและความอดทน ไม่ว่าจะเหนื่อยแค่ไหนแม่ก็ไม่เคยบ่นให้หนูรู้สึกแย่เลยสักครั้ง</p>
+        </div>
+
+        <!-- PAGE 3 -->
+        <div class="page" data-i="2">
+          <div class="eyebrow">ความทรงจำ</div>
+          <h1>ความทรงจำดี ๆ ของเรา</h1>
+          <div class="photo-frame filled" id="frame-p3">
+            <img id="img-p3" src="images/p3.jpg" style="display:block;">
+          </div>
+          <p>ทุกช่วงเวลาที่ได้อยู่กับแม่ คือความทรงจำที่หนูเก็บไว้ในใจเสมอครับ</p>
+        </div>
+
+        <!-- PAGE 4 : dedicated big photo page -->
+        <div class="page" data-i="3">
+          <div class="eyebrow">ภาพความทรงจำพิเศษ</div>
+          <h1>รูปนี้...หนูรักที่สุด</h1>
+          <div class="photo-frame big filled" id="frame-pbig">
+            <img id="img-pbig" src="images/pbig.jpg" style="display:block;">
+          </div>
+        </div>
+
+        <!-- PAGE 5 -->
+        <div class="page" data-i="4">
+          <div class="eyebrow">คำสัญญา</div>
+          <h1>หนูสัญญาว่า...</h1>
+          <div class="photo-frame filled" id="frame-p5">
+            <img id="img-p5" src="images/p5.jpg" style="display:block;">
+          </div>
+          <p>จะดูแลตัวเองให้ดี จะตั้งใจเรียน/ทำงาน และจะกลับมาหาแม่บ่อย ๆ<br>ไม่ว่าหนูจะโตแค่ไหน หนูก็ยังเป็นลูกของแม่เสมอครับ</p>
+          <div class="heart-row">
+            <svg class="mini-heart" viewBox="0 0 24 24" fill="#8FC3E6"><path d="M12 21s-7-4.4-9.3-8.7C1.2 9 2.6 5.7 5.7 5.3c1.9-.2 3.5.9 4.1 2.4.6-1.5 2.2-2.6 4.1-2.4 3.1.4 4.5 3.7 3 6.9C19 16.6 12 21 12 21z"/></svg>
+            <svg class="mini-heart" viewBox="0 0 24 24" fill="#F6C9D6"><path d="M12 21s-7-4.4-9.3-8.7C1.2 9 2.6 5.7 5.7 5.3c1.9-.2 3.5.9 4.1 2.4.6-1.5 2.2-2.6 4.1-2.4 3.1.4 4.5 3.7 3 6.9C19 16.6 12 21 12 21z"/></svg>
+            <svg class="mini-heart" viewBox="0 0 24 24" fill="#EFC873"><path d="M12 21s-7-4.4-9.3-8.7C1.2 9 2.6 5.7 5.7 5.3c1.9-.2 3.5.9 4.1 2.4.6-1.5 2.2-2.6 4.1-2.4 3.1.4 4.5 3.7 3 6.9C19 16.6 12 21 12 21z"/></svg>
+          </div>
+        </div>
+
+        <!-- PAGE 6 -->
+        <div class="page" data-i="5">
+          <div class="eyebrow">ขอให้แม่</div>
+          <h1>สุขภาพแข็งแรงนะครับ</h1>
+          <div class="photo-frame filled" id="frame-p6">
+            <img id="img-p6" src="images/p6.jpg" style="display:block;">
+          </div>
+          <p>ขอให้แม่มีความสุขทุกวัน ไม่เจ็บไม่ป่วย ยิ้มเยอะ ๆ<br>เพราะรอยยิ้มของแม่คือความสุขของหนูครับ 🌼</p>
+        </div>
+
+        <!-- PAGE 7 : closing (no photo yet – tap to add, permanent once set) -->
+        <div class="page" data-i="6">
+          <div class="eyebrow">รักแม่ที่สุด</div>
+          <h1>รักแม่ที่สุดในโลกครับ 💙</h1>
+          <div class="photo-frame filled" id="frame-p7">
+            <img id="img-p7" src="images/p7.jpg" style="display:block;">
+          </div>
+          <div class="ribbon-divider"></div>
+          <div class="signature">— ด้วยรักจากลูก</div>
+        </div>
+
+      </div>
+
+      <div class="arrow-btn left disabled" id="prevBtn" onclick="go(-1)">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </div>
+      <div class="arrow-btn right" id="nextBtn" onclick="go(1)">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
+      </div>
+
+      <div class="nav-dots" id="dots"></div>
+    </div>
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
